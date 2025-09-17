@@ -1,0 +1,21 @@
+#root
+{
+    text-align: center;;
+}
+
+
+h1{
+    color: blue;
+    text-align: center;
+}
+
+.signp{
+    background-color: bisque;
+    border: 2px  solid;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    height: 300px;
+    width: 700px;
+}
